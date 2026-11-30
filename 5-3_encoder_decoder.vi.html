@@ -30,7 +30,7 @@ if(!want||want==="ko")return;
 var de=document.documentElement;de.style.visibility="hidden";var done=false;function show(){if(!done){done=true;de.style.visibility=""}}setTimeout(show,2500);
 if(location.protocol==="file:"){if(stored)location.replace(url(want));else show();return}
 try{fetch(url(want).split("#")[0],{method:"HEAD",cache:"no-store"}).then(function(r){if(r.ok)location.replace(url(want));else show()},show)}catch(e){show()}
-})();</script><link rel="alternate" hreflang="ko" href="5-3_encoder_decoder.html"><link rel="alternate" hreflang="en" href="5-3_encoder_decoder.en.html"><link rel="alternate" hreflang="zh-CN" href="5-3_encoder_decoder.zh.html"><link rel="alternate" hreflang="ja" href="5-3_encoder_decoder.ja.html"><link rel="alternate" hreflang="uz" href="5-3_encoder_decoder.uz.html"><link rel="alternate" hreflang="ru" href="5-3_encoder_decoder.ru.html"><link rel="alternate" hreflang="x-default" href="5-3_encoder_decoder.html">
+})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>5-3 Bộ mã hóa·giải mã — Thu chuyển động rồi mở ra | AI chuyển động</title>
 <meta name="description" content="Bộ mã hóa·giải mã nén và giãn 1.196 số của động tác người que thành 16 số. Gồm bản đồ tiềm ẩn và núm xoay, khử rung và khôi phục phần khuất, phát hiện đổ rác với ít dữ liệu, và sinh động tác không cần núm xoay. Viết bởi Ahn Sangsun.">

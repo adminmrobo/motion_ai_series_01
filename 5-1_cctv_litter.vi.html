@@ -30,7 +30,7 @@ if(!want||want==="ko")return;
 var de=document.documentElement;de.style.visibility="hidden";var done=false;function show(){if(!done){done=true;de.style.visibility=""}}setTimeout(show,2500);
 if(location.protocol==="file:"){if(stored)location.replace(url(want));else show();return}
 try{fetch(url(want).split("#")[0],{method:"HEAD",cache:"no-store"}).then(function(r){if(r.ok)location.replace(url(want));else show()},show)}catch(e){show()}
-})();</script><link rel="alternate" hreflang="ko" href="5-1_cctv_litter.html"><link rel="alternate" hreflang="en" href="5-1_cctv_litter.en.html"><link rel="alternate" hreflang="zh-CN" href="5-1_cctv_litter.zh.html"><link rel="alternate" hreflang="ja" href="5-1_cctv_litter.ja.html"><link rel="alternate" hreflang="uz" href="5-1_cctv_litter.uz.html"><link rel="alternate" hreflang="ru" href="5-1_cctv_litter.ru.html"><link rel="alternate" hreflang="x-default" href="5-1_cctv_litter.html">
+})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>5-1 Vứt rác CCTV — bắt người bằng người que | AI động tác</title>
 <meta name="description" content="Từ số liệu trên màn hình CCTV, máy tìm người, đổi họ thành hình que gồm 13 khớp, rồi dùng 4 đặc trưng chuyển động để phân biệt hành vi vứt rác bừa bãi. So sánh luật và học máy, phòng điều khiển trực tiếp, hai đoạn mã Colab. Viết bởi Ahn Sangsun.">

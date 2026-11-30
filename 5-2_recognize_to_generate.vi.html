@@ -30,7 +30,7 @@ if(!want||want==="ko")return;
 var de=document.documentElement;de.style.visibility="hidden";var done=false;function show(){if(!done){done=true;de.style.visibility=""}}setTimeout(show,2500);
 if(location.protocol==="file:"){if(stored)location.replace(url(want));else show();return}
 try{fetch(url(want).split("#")[0],{method:"HEAD",cache:"no-store"}).then(function(r){if(r.ok)location.replace(url(want));else show()},show)}catch(e){show()}
-})();</script><link rel="alternate" hreflang="ko" href="5-2_recognize_to_generate.html"><link rel="alternate" hreflang="en" href="5-2_recognize_to_generate.en.html"><link rel="alternate" hreflang="zh-CN" href="5-2_recognize_to_generate.zh.html"><link rel="alternate" hreflang="ja" href="5-2_recognize_to_generate.ja.html"><link rel="alternate" hreflang="uz" href="5-2_recognize_to_generate.uz.html"><link rel="alternate" hreflang="ru" href="5-2_recognize_to_generate.ru.html"><link rel="alternate" hreflang="x-default" href="5-2_recognize_to_generate.html">
+})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Từ nhận diện sang tạo ra — lật ngược mũi tên của bảng đặc trưng | AI động tác</title>
 <meta name="description" content="Đảo mũi tên của mô hình phân biệt để thành mô hình sinh. Dữ liệu động tác người que là một bảng gồm 1.196 số; trộn tọa độ làm tay gập lại. Chấm bốn bộ sinh theo độ giống thật, đa dạng và mới lạ. Tác giả: Ahn Sangsun.">
